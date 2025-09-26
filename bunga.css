@@ -33,7 +33,7 @@ body {
 
 .flowers {
   position: relative;
-  transform: scale(0.9);
+  transform: scale(2);
 }
 
 .flower {
@@ -137,8 +137,8 @@ body {
   position: absolute;
   bottom: 0;
   left: 50%;
-  width: 8vmin;
-  height: 11vmin;
+  width: 12vmin;
+  height: 16vmin;
   border-radius: 51% 49% 47% 53%/44% 45% 55% 69%;
   background: linear-gradient(135deg, #ff99cc, #ff66b2);
   background-image: linear-gradient(to top, #eb426c, #ffa7ed);
@@ -169,8 +169,8 @@ body {
   position: absolute;
   left: -3.5vmin;
   top: -3vmin;
-  width: 9vmin;
-  height: 4vmin;
+  width: 14vmin;
+  height: 7vmin;
   border-radius: 50%;
   background-color: #fff;
 }
@@ -986,9 +986,9 @@ body {
 }
 
 /* Media query untuk layar HP */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .flowers {
-    transform: scale(0.6);
+    transform: scale(2.5);
   }
 
   .flower__leaf {
